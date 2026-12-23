@@ -1,0 +1,20 @@
+{
+  "id": "./",
+  "name": "PocketSpace - Your Personal Space",
+  "short_name": "PocketSpace",
+  "description": "Your personal productivity application for tasks and notes.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f5f8f6",
+  "theme_color": "#146c43",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

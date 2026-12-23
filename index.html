@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#146c43">
+  <meta name="description" content="PocketSpace helps you organise tasks and notes in a simple installable app.">
+  <title>PocketSpace - Your Personal Space</title>
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" href="./icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="PocketSpace home">
+      <span class="logo">P</span><span>PocketSpace</span>
+    </a>
+    <button id="installBtn" class="install-btn" hidden>Install App</button>
+  </header>
+
+  <main class="container" id="home">
+    <section class="welcome">
+      <p class="eyebrow">YOUR PERSONAL SPACE</p>
+      <h1>Make today<br>count.</h1>
+      <p>Organise your thoughts and get things done.</p>
+    </section>
+
+    <section class="stats" aria-label="Task statistics">
+      <div class="stat-card"><span>Total tasks</span><strong id="totalTasks">0</strong></div>
+      <div class="stat-card"><span>Completed</span><strong id="completedTasks">0</strong></div>
+    </section>
+
+    <section class="panel" id="tasks">
+      <div class="section-heading">
+        <div><p class="eyebrow">STAY PRODUCTIVE</p><h2>My tasks</h2></div>
+      </div>
+      <form id="taskForm" class="add-form">
+        <label class="sr-only" for="taskInput">New task</label>
+        <input type="text" id="taskInput" placeholder="What needs to be done?" maxlength="120" required>
+        <button type="submit">Add</button>
+      </form>
+      <ul id="taskList" class="task-list"></ul>
+    </section>
+
+    <section class="panel" id="notes">
+      <p class="eyebrow">YOUR IDEAS</p>
+      <h2>Quick notes</h2>
+      <label class="sr-only" for="notesInput">Your notes</label>
+      <textarea id="notesInput" placeholder="Write your thoughts here..." rows="5" maxlength="5000"></textarea>
+      <p class="save-message" id="saveMessage" aria-live="polite">Your notes are saved automatically on this device.</p>
+    </section>
+
+    <section class="offline-card">
+      <span class="online-dot" aria-hidden="true"></span>
+      <div><strong id="connectionStatus">Checking connection...</strong><p>Your app is designed to work offline after it has loaded once.</p></div>
+    </section>
+    <p class="privacy-note">Your tasks and notes are stored only in this browser on this device.</p>
+  </main>
+
+  <nav class="bottom-nav" aria-label="Main navigation">
+    <a href="#home">⌂ <span>Home</span></a>
+    <a href="#tasks">✓ <span>Tasks</span></a>
+    <a href="#notes">▤ <span>Notes</span></a>
+  </nav>
+  <script src="./app.js"></script>
+</body>
+</html>
